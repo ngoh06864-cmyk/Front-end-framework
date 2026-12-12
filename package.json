@@ -15,6 +15,9 @@
     "vue": "^3.5.46",
     "vue-router": "^5.5.3"
   },
+  "optionalDependencies": {
+    "@rolldown/binding-wasm32-wasi": "^1.5.0"
+  },
   "devDependencies": {
     "@rolldown/binding-wasm32-wasi": "^1.5.0"
   }
